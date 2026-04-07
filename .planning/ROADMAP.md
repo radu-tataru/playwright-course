@@ -10,7 +10,7 @@
 
 - [ ] **Phase 1: Site Infrastructure** — Deploy GitHub Pages skeleton with full CSS stack, navigation, and interactive utilities
 - [ ] **Phase 2: Exercise Infrastructure** — Codespaces-ready exercise repo with per-session starter/complete branches
-- [ ] **Phase 3: Foundation Content (Sessions 0–1)** — Environment setup and TypeScript primer for C# engineers
+- [x] **Phase 3: Foundation Content (Sessions 0–1)** — Environment setup and TypeScript primer for C# engineers
 - [ ] **Phase 4: Core Test Content (Sessions 2–4)** — First test, locators, assertions — four flat-test sessions with quizzes and projects
 - [ ] **Phase 5: Forms and POM Content (Sessions 5–6)** — Complete Swag Labs checkout flow and first Page Object Model
 
@@ -86,9 +86,9 @@ Plans:
 **Plans:** 3 plans
 
 Plans:
-- [ ] 03-01-PLAN.md — Bridge callout CSS components (.bridge, .bridge-code) in components.css
-- [ ] 03-02-PLAN.md — Session 0: Environment Setup page (Codespace fork/open/verify walkthrough)
-- [ ] 03-03-PLAN.md — Session 1: TypeScript Primer page (types, interfaces, async/await, type erasure demo)
+- [x] 03-01-PLAN.md — Bridge callout CSS components (.bridge, .bridge-code) in components.css
+- [x] 03-02-PLAN.md — Session 0: Environment Setup page (Codespace fork/open/verify walkthrough)
+- [x] 03-03-PLAN.md — Session 1: TypeScript Primer page (types, interfaces, async/await, type erasure demo)
 
 **UI hint**: yes
 **Research flag**: standard
@@ -135,6 +135,6 @@ Plans:
 |-------|----------------|--------|-----------|
 | 1. Site Infrastructure | 0/3 | Planning complete | — |
 | 2. Exercise Infrastructure | 0/2 | Planning complete | — |
-| 3. Foundation Content (Sessions 0–1) | 0/3 | Planning complete | — |
+| 3. Foundation Content (Sessions 0–1) | 3/3 | Complete | 2026-04-07 |
 | 4. Core Test Content (Sessions 2–4) | 0/? | Not started | — |
 | 5. Forms and POM Content (Sessions 5–6) | 0/? | Not started | — |

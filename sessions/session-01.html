@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- UPDATE: Change href to /your-repo-name/ when deploying to GitHub Pages -->
+  <base href="/">
+  <title>Session 1: TypeScript Primer | Playwright for QA Engineers</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2.1.1/css/pico.classless.min.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/syntax.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/atom-one-dark.min.css">
+</head>
+<body>
+  <div class="site-layout">
+    <aside class="sidebar">
+      <nav>
+        <h2>Sessions</h2>
+        <a href="sessions/session-00.html">Session 0: Environment Setup</a>
+        <a href="sessions/session-01.html">Session 1: TypeScript Primer</a>
+        <a href="sessions/session-02.html">Session 2: First Test</a>
+        <a href="sessions/session-03.html">Session 3: Locators</a>
+        <a href="sessions/session-04.html">Session 4: Assertions</a>
+        <a href="sessions/session-05.html">Session 5: Form Testing</a>
+        <a href="sessions/session-06.html">Session 6: Page Object Model</a>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <h1>Session 1: TypeScript Primer</h1>
+
+      <div class="callout callout-note">
+        <p><strong>Why this matters</strong></p>
+        <ul>
+          <li>You can read any TypeScript snippet in this course without confusion</li>
+          <li>You understand why Playwright uses TypeScript and what benefit it gives you</li>
+          <li>You know that TypeScript types do not exist when your tests actually run</li>
+        </ul>
+        <p>Without this, the type annotations in every Playwright code block would feel like noise, and you wouldn't know when to trust them.</p>
+      </div>
+
+      <h2>TypeScript Is JavaScript with Labels</h2>
+
+      <p>TypeScript adds type annotations to JavaScript. The annotations help your editor catch mistakes before you run any code. At runtime, they are erased — the browser and Node.js run pure JavaScript. You're not learning a new language from scratch: TypeScript is JavaScript with a layer of type information on top. If you've ever looked at JavaScript and thought "how does anyone know what type this is?" — TypeScript is the answer.</p>
+
+      <p>As a C# engineer, you already think in types. TypeScript is the same instinct, with lighter syntax. There are no access modifiers, no explicit constructors required, and no compiled binary. Just labels that your editor reads and then discards.</p>
+
+      <div class="bridge">
+        <p>TypeScript's relationship to JavaScript is similar to how C# compiles to IL (Intermediate Language). You write typed source code; the compiler produces something without those types visible. The key difference: TypeScript's output is readable JavaScript, not binary bytecode. You can open the compiled <code>.js</code> file and read it — it looks almost identical to your source, just without the type annotations. This is why TypeScript is sometimes called a "development tool, not a runtime" — Node.js has never heard of TypeScript.</p>
+      </div>
+
+      <h2>Types and Type Inference</h2>
+
+      <p>TypeScript supports the primitive types you know from C#: <code>string</code>, <code>number</code>, <code>boolean</code>. Arrays are written as <code>string[]</code> (or <code>number[]</code>, etc.). You can also express "this value can be a string OR null" using a union type: <code>string | null</code>.</p>
+
+      <p>One key difference from early C#: TypeScript can <em>infer</em> types. If you write <code>const username = 'standard_user'</code>, TypeScript knows that <code>username</code> is a <code>string</code> — you don't have to write the annotation explicitly. Modern C# has the same capability via <code>var</code>, so this should feel familiar.</p>
+
+      <div class="bridge-code">
+        <div class="bridge-panels">
+          <div>
+            <p class="bridge-panel-label">C#</p>
+            <pre><code class="language-csharp">string username = "standard_user";
+int retryCount = 3;
+bool isLoggedIn = false;
+string[] products = { "Backpack", "Bike Light" };</code></pre>
+          </div>
+          <div>
+            <p class="bridge-panel-label">TypeScript</p>
+            <pre><code class="language-typescript">const username: string = 'standard_user';
+const retryCount: number = 3;
+const isLoggedIn: boolean = false;
+const products: string[] = ['Backpack', 'Bike Light'];
+
+// TypeScript can also infer the type:
+const username2 = 'standard_user'; // type: string (inferred)</code></pre>
+          </div>
+        </div>
+      </div>
+
+      <h2>Interfaces and Type Aliases</h2>
+
+      <p>TypeScript's <code>interface</code> is similar to a C# class used purely as a data shape — a DTO or POCO. The critical difference: a TypeScript interface describes shape only. There is no implementation, no constructor, and no access modifiers (<code>public</code>, <code>private</code>). It's a contract that says "any object with these fields is acceptable here."</p>
+
+      <p>TypeScript also has <code>type</code> aliases, which are an alternative syntax for naming a shape. For simple data structures you'll see both used interchangeably in Playwright codebases.</p>
+
+      <div class="bridge-code">
+        <div class="bridge-panels">
+          <div>
+            <p class="bridge-panel-label">C#</p>
+            <pre><code class="language-csharp">public class LoginCredentials
+{
+    public string Username { get; set; }
+    public string Password { get; set; }
+}</code></pre>
+          </div>
+          <div>
+            <p class="bridge-panel-label">TypeScript</p>
+            <pre><code class="language-typescript">interface LoginCredentials {
+  username: string;
+  password: string;
+}
+
+// Used exactly like a C# object:
+const user: LoginCredentials = {
+  username: 'standard_user',
+  password: 'secret_sauce',
+};</code></pre>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout callout-tip">
+        <p><strong>When will you see interfaces in this course?</strong></p>
+        <p>In Playwright tests, you will see interfaces for test data and page object method parameters. You won't write them yourself until Session 6 (Page Object Model) — for now, practice reading them and recognising what they describe.</p>
+      </div>
+
+      <h2>async/await</h2>
+
+      <p><code>async</code>/<code>await</code> in TypeScript works exactly like in C#. Same keywords, same concept: "don't block the thread — wait for the operation to finish." Every Playwright browser action is asynchronous because it's communicating with a real browser process over a protocol. Without <code>await</code>, your test code would move on to the next line before the browser has finished acting.</p>
+
+      <div class="bridge-code">
+        <div class="bridge-panels">
+          <div>
+            <p class="bridge-panel-label">C# / Reqnroll</p>
+            <pre><code class="language-csharp">public async Task&lt;bool&gt; LoginAsync()
+{
+    await driver.FindElement(...).ClickAsync();
+    return true;
+}</code></pre>
+          </div>
+          <div>
+            <p class="bridge-panel-label">TypeScript / Playwright</p>
+            <pre><code class="language-typescript">async function login(page: Page): Promise&lt;void&gt; {
+  await page.getByRole('button', { name: 'Login' }).click();
+}</code></pre>
+          </div>
+        </div>
+      </div>
+
+      <div class="bridge">
+        <p>Same keyword (<code>async</code>), same concept (don't block — wait for the operation to finish). The main difference: C# uses <code>Task&lt;T&gt;</code> for the return type; TypeScript uses <code>Promise&lt;T&gt;</code>. In practice, when you see <code>await</code> in a Playwright test, read it as "wait for the browser to finish this action."</p>
+      </div>
+
+      <div class="callout callout-warning">
+        <p><strong>Forgetting await is the most common beginner mistake</strong></p>
+        <p>Every Playwright action returns a Promise. If you forget <code>await</code>, the test moves on without waiting for the browser. Your ESLint configuration (set up in Session 0) will catch this mistake with a red underline — but understanding WHY <code>await</code> matters is the key insight.</p>
+      </div>
+
+      <h2>TypeScript Is Erased at Runtime</h2>
+
+      <p>TypeScript types only exist during development. When TypeScript compiles to JavaScript, all type annotations are removed. The browser (and Node.js) never see them. This is the single most important fact to understand about TypeScript — it explains why type errors don't crash your tests at runtime, and why adding TypeScript annotations has zero performance cost.</p>
+
+      <p>Here's a typed TypeScript source file:</p>
+
+      <pre data-filename="login.ts"><code class="language-typescript">interface Credentials {
+  username: string;
+  password: string;
+}
+
+function buildLoginUrl(creds: Credentials): string {
+  return `https://www.saucedemo.com/?user=${creds.username}`;
+}
+
+const user: Credentials = {
+  username: 'standard_user',
+  password: 'secret_sauce',
+};</code></pre>
+
+      <p>After <code>tsc</code> compiles it, the JavaScript output looks like this — notice that the interface, the type annotations, and the return type are completely gone:</p>
+
+      <pre data-filename="login.js (compiled output)"><code class="language-javascript">function buildLoginUrl(creds) {
+  return `https://www.saucedemo.com/?user=${creds.username}`;
+}
+
+const user = {
+  username: 'standard_user',
+  password: 'secret_sauce',
+};</code></pre>
+
+      <div class="callout callout-tip">
+        <p><strong>Key insight</strong></p>
+        <p>TypeScript is a development tool, not a runtime. It catches mistakes before you run your tests. At test execution time, Node.js runs pure JavaScript — it has never heard of TypeScript.</p>
+      </div>
+
+      <h2>Reading Check</h2>
+
+      <div class="callout callout-note">
+        <p><strong>Self-assessment — answer these in your head before moving on</strong></p>
+        <ol>
+          <li>Look at this line: <code>const count: number = 5;</code> — what happens if you write <code>count = 'five';</code> next? (Hint: TypeScript knows the type.)</li>
+          <li>What is the TypeScript equivalent of a C# <code>Task&lt;string&gt;</code>?</li>
+          <li>After TypeScript compiles to JavaScript, do the type annotations exist in the output file?</li>
+          <li>Why does Playwright require <code>await</code> before every browser action?</li>
+        </ol>
+      </div>
+
+      <p>If you can answer these confidently, you're ready for Session 2 where you'll write your first Playwright test.</p>
+
+      <nav class="prev-next">
+        <a class="prev" href="sessions/session-00.html">Session 0: Environment Setup</a>
+        <a class="next" href="sessions/session-02.html">Session 2: First Test</a>
+      </nav>
+    </main>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/typescript.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/csharp.min.js"></script>
+  <script>hljs.highlightAll();</script>
+  <script src="js/nav.js" defer></script>
+  <script src="js/utils.js" defer></script>
+</body>
+</html>

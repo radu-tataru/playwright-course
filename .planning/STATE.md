@@ -3,12 +3,13 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: planning
-last_updated: "2026-04-07T19:03:53.961Z"
+stopped_at: "Completed 03-03-PLAN.md (Session 1: TypeScript Primer page)"
+last_updated: "2026-04-07T19:34:21.725Z"
 progress:
   total_phases: 5
-  completed_phases: 2
-  total_plans: 5
-  completed_plans: 5
+  completed_phases: 3
+  total_plans: 8
+  completed_plans: 8
 ---
 
 # Project State
@@ -21,14 +22,14 @@ progress:
 
 ## Current Phase
 
-None — not started
+Phase 03 — foundation-content-sessions-0-1 (All 3 plans complete — phase done. Next: Phase 04 Core Test Content)
 
 ## Project Reference
 
 See: .planning/PROJECT.md (updated 2026-04-07)
 
 **Core value:** Engineers leave each session able to write and run real tests
-**Current focus:** Phase 02 — exercise-infrastructure
+**Current focus:** Phase 03 — foundation-content-sessions-0-1
 
 ---
 
@@ -38,7 +39,7 @@ See: .planning/PROJECT.md (updated 2026-04-07)
 |---|-------|--------|
 | 1 | Site Infrastructure | Not started |
 | 2 | Exercise Infrastructure | Not started |
-| 3 | Foundation Content (Sessions 0–1) | Not started |
+| 3 | Foundation Content (Sessions 0–1) | Complete (3/3 plans) |
 | 4 | Core Test Content (Sessions 2–4) | Not started |
 | 5 | Forms and POM Content (Sessions 5–6) | Not started |
 
@@ -50,8 +51,8 @@ See: .planning/PROJECT.md (updated 2026-04-07)
 |--------|-------|
 | Phases defined | 5 |
 | Requirements mapped | 27/27 |
-| Plans complete | 0 |
-| Sessions authored | 0/7 |
+| Plans complete | 3 (03-01: bridge callout CSS, 03-02: Session 0 page, 03-03: Session 1 page) |
+| Sessions authored | 2/7 |
 
 ---
 | Phase 01-site-infrastructure P01 | 2 | 2 tasks | 5 files |
@@ -64,7 +65,15 @@ See: .planning/PROJECT.md (updated 2026-04-07)
 
 ### Decisions
 
-()
+- [Phase 03-01-bridge-callout-css]: Bridge label rendered via ::before pseudo-element — keeps HTML clean, no wrapper element needed for authors
+- [Phase 03-01-bridge-callout-css]: .bridge and .bridge-code share identical visual treatment (red accent border, 7% opacity background) — consistent brand for all bridge content
+- [Phase 03-02-session-00]: Session 0 prev link goes to index.html (Course Home) — no session precedes it
+- [Phase 03-02-session-00]: Codespace URL uses OWNER placeholder with HTML comment — must update when exercise repo is pushed
+- [Phase 03-02-session-00]: callout-tip used to explain 'No tests found' success state — prevents learner confusion on first run
+- [Phase 03-02-session-00]: 'Why this matters' box pattern: skill preview bullets + 'Without this you would...' sentence, before first h2
+- [Phase 03-03-session-01]: Session pages with C# code blocks must include csharp.min.js language pack after typescript.min.js — omitting it leaves C# blocks unstyled
+- [Phase 03-03-session-01]: Reading Check implemented as prose questions in callout-note (no interactive quiz) — per D-04 constraint for Session 1
+- [Phase 03-03-session-01]: Type erasure demo pattern established: data-filename="X.ts" source block followed by data-filename="X.js (compiled output)" block
 
 - [Phase 01-site-infrastructure]: Dark theme with navy/red accent colors for engineering-familiar aesthetic; CSS files linked separately (not @import) for independent caching; GitHub Pages Actions API v4/v5 over legacy gh-pages branch
 - [Phase 01-site-infrastructure]: Sidebar HTML duplicated across pages (not JS-injected) — static-site compatible, JS-free, readable source for students
@@ -94,6 +103,6 @@ See: .planning/PROJECT.md (updated 2026-04-07)
 
 ## Session Continuity
 
-**Last session:** 2026-04-07T19:00:16.573Z
-**Next action:** Run `/gsd:plan-phase 1` to generate plans for Phase 1 (Site Infrastructure)
-**Parallel option:** Phase 2 (Exercise Infrastructure) can be planned and executed concurrently with Phase 1
+**Last session:** 2026-04-07T20:15:00Z
+**Stopped at:** Completed 03-03-PLAN.md (Session 1: TypeScript Primer page)
+**Next action:** Phase 03 complete. Begin Phase 04 — Core Test Content (Sessions 2–4)

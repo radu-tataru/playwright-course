@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- UPDATE: Change href to /your-repo-name/ when deploying to GitHub Pages -->
+  <base href="/">
+  <title>Session 0: Environment Setup | Playwright for QA Engineers</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2.1.1/css/pico.classless.min.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/syntax.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/atom-one-dark.min.css">
+</head>
+<body>
+  <div class="site-layout">
+    <aside class="sidebar">
+      <nav>
+        <h2>Sessions</h2>
+        <a href="sessions/session-00.html">Session 0: Environment Setup</a>
+        <a href="sessions/session-01.html">Session 1: TypeScript Primer</a>
+        <a href="sessions/session-02.html">Session 2: First Test</a>
+        <a href="sessions/session-03.html">Session 3: Locators</a>
+        <a href="sessions/session-04.html">Session 4: Assertions</a>
+        <a href="sessions/session-05.html">Session 5: Form Testing</a>
+        <a href="sessions/session-06.html">Session 6: Page Object Model</a>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <h1>Session 0: Environment Setup</h1>
+
+      <div class="callout callout-note">
+        <p><strong>Why this matters</strong></p>
+        <ul>
+          <li>You can open your exercise environment with one click — no Node.js install, no npm errors</li>
+          <li>You can confirm Playwright is installed and ready before writing a single line of code</li>
+        </ul>
+        <p>Without this, you'd spend the first session debugging your local environment instead of learning Playwright.</p>
+      </div>
+
+      <h2>What Is a Codespace?</h2>
+      <p>A GitHub Codespace is a cloud-hosted development environment that runs VS Code in your browser. It comes with Node.js, all Playwright browser binaries, and the Playwright VS Code extension pre-installed. You do not need to install anything on your own machine.</p>
+      <p>Everything you need to run Playwright tests is already configured inside the Codespace. You open it, wait about 60 seconds for it to build, and you are ready to write and run tests.</p>
+
+      <div class="bridge">
+        <p>In your C# and Reqnroll work, your team probably maintained a shared dev environment or provided a pre-configured virtual machine so everyone started from the same baseline. A Codespace is the same idea — a fully configured workstation — except it spins up in 60 seconds, lives on GitHub, and is torn down when you are done. No IT ticket required.</p>
+      </div>
+
+      <h2>Step 1: Fork the Exercise Repo</h2>
+      <p>The course exercises live in a separate GitHub repository. Before you can edit anything, you need your own copy of that repository. This is called forking.</p>
+      <p>When you click the Codespace button in the exercise block below, GitHub will ask whether you want to fork the repository first. Click <strong>Fork repository</strong>. Your fork is a personal copy under your own GitHub account — any changes you make stay in your fork and do not affect other learners.</p>
+      <p>You will use the same fork for all sessions throughout the course. Each session has its own branch in the exercise repo, so you will switch branches as you progress — but the fork itself remains your workspace for the entire course.</p>
+
+      <h2>Step 2: Open Your Codespace</h2>
+      <p>Click the <strong>Open in GitHub Codespaces</strong> button in the exercise block below. This opens VS Code in your browser with the exercise repo loaded and ready.</p>
+      <p>The first time you open a Codespace it takes 1–2 minutes to build — it is pulling the Playwright Docker image and installing dependencies. Subsequent opens are faster because the environment is cached.</p>
+      <p>The Codespace comes with the Playwright VS Code extension and ESLint pre-configured. You do not need to install any extensions or run any setup commands — the <code>.devcontainer/devcontainer.json</code> file in the repo handles all of this automatically.</p>
+
+      <h2>Step 3: Verify Playwright Is Ready</h2>
+      <p>Once the Codespace has finished building, open the integrated terminal (press <kbd>Ctrl+`</kbd> or go to Terminal → New Terminal) and run:</p>
+      <pre><code class="language-bash">npx playwright test</code></pre>
+
+      <p>You will see one of two outputs:</p>
+      <pre><code class="language-bash">No tests found
+# or
+0 passed (0ms)</code></pre>
+
+      <div class="callout callout-tip">
+        <p><strong>Why "No tests found" is a success</strong></p>
+        <p>The exercise repo starts with an empty <code>/tests</code> directory. Playwright scanned the project, found nothing to run, and exited cleanly. This is exactly what you want — it proves the test runner is installed and working correctly. In Session 2 you will write your first test and that output will change to <em>"1 passed"</em>.</p>
+      </div>
+
+      <h2>What Just Happened?</h2>
+      <p>You have completed the entire environment setup for this course. Here is what you accomplished:</p>
+      <ul>
+        <li>Forked the exercise repository to your own GitHub account</li>
+        <li>Opened a fully configured cloud development environment</li>
+        <li>Confirmed that the Playwright test runner is installed and working</li>
+      </ul>
+      <p>Here is what you did <em>not</em> need to do:</p>
+      <ul>
+        <li>Install Node.js or manage Node version conflicts</li>
+        <li>Install Playwright browsers manually</li>
+        <li>Configure PATH variables or npm permissions</li>
+        <li>Debug <code>EACCES</code> or <code>EPERM</code> npm errors on a corporate machine</li>
+      </ul>
+      <p>You are ready for Session 1. Keep the Codespace open in a browser tab — you will return to it in Session 2 when you write your first test.</p>
+
+      <div class="exercise-block">
+        <h3>Session 0 Exercise</h3>
+        <ol>
+          <li>Click the button below to open the exercise repo in a GitHub Codespace</li>
+          <li>When prompted, click <strong>Fork repository</strong> to create your own copy</li>
+          <li>Wait for the Codespace to finish building (this takes 1–2 minutes the first time)</li>
+          <li>In the terminal, run: <code>npx playwright test</code></li>
+          <li>You should see <em>"No tests found"</em> or <em>"0 passed"</em> — this is correct. The environment is working.</li>
+        </ol>
+
+        <a class="btn-exercise"
+           href="https://github.com/codespaces/new?repo=radu-tataru/playwright-course-exercises&ref=session-00-starter"
+           target="_blank"
+           rel="noopener noreferrer">
+          Open in GitHub Codespaces
+        </a>
+
+        <p><small>If your organisation blocks Codespaces, contact your instructor — a local setup guide is available separately.</small></p>
+      </div>
+
+      <nav class="prev-next">
+        <a class="prev" href="index.html">Course Home</a>
+        <a class="next" href="sessions/session-01.html">Session 1: TypeScript Primer</a>
+      </nav>
+    </main>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/typescript.min.js"></script>
+  <script>hljs.highlightAll();</script>
+  <script src="js/nav.js" defer></script>
+  <script src="js/utils.js" defer></script>
+</body>
+</html>

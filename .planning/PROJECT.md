@@ -14,6 +14,8 @@ Engineers leave each session able to write and run real tests — not just read 
 
 - [x] Course website is a static HTML5/CSS3 site with no backend, deployable to GitHub Pages — *Validated in Phase 01: site-infrastructure*
 - [x] Course repo hosted on GitHub with GitHub Pages delivery — *Validated in Phase 01: site-infrastructure (deploy workflow created; end-to-end pending repo)*
+- [x] Course content bridges from C#+Reqnroll mental model to Playwright concepts — *Validated in Phase 03: foundation-content-sessions-0-1 (bridge callout CSS components and explicit C# analogues in Session 0 and Session 1)*
+- [x] ~10–12 two-hour sessions (Sessions 0–1 complete) — *Partially validated in Phase 03: first two sessions authored with 2-hour constraint enforced via D-03, D-04*
 
 ### Active
 
@@ -81,4 +83,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-04-07 after initialization*
+*Last updated: 2026-04-07 after Phase 03 (foundation-content-sessions-0-1) completion — Sessions 0 and 1 authored*
