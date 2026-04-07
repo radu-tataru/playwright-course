@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- UPDATE: Change href to match your GitHub repo name -->
+  <base href="/Playwright-course/">
+  <title>Session Template | Playwright for QA Engineers</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2.1.1/css/pico.classless.min.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/syntax.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/atom-one-dark.min.css">
+</head>
+<body>
+  <div class="site-layout">
+    <aside class="sidebar">
+      <nav>
+        <h2>Sessions</h2>
+        <a href="sessions/session-00.html">Session 0: Environment Setup</a>
+        <a href="sessions/session-01.html">Session 1: TypeScript Primer</a>
+        <a href="sessions/session-02.html">Session 2: First Test</a>
+        <a href="sessions/session-03.html">Session 3: Locators</a>
+        <a href="sessions/session-04.html">Session 4: Assertions</a>
+        <a href="sessions/session-05.html">Session 5: Form Testing</a>
+        <a href="sessions/session-06.html">Session 6: Page Object Model</a>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <h1>Session Template</h1>
+      <p>This is a template for session pages. Replace this content with the session's learning objectives, theory, and exercises. Each session covers one focused topic and ends with a hands-on exercise you can run immediately.</p>
+
+      <h2>TypeScript Example</h2>
+      <pre><code class="language-typescript">import { test, expect } from '@playwright/test';
+
+test('login with valid credentials', async ({ page }) => {
+  await page.goto('https://www.saucedemo.com/');
+  await page.getByPlaceholder('Username').fill('standard_user');
+  await page.getByPlaceholder('Password').fill('secret_sauce');
+  await page.getByRole('button', { name: 'Login' }).click();
+
+  await expect(page).toHaveURL(/inventory/);
+  await expect(page.getByText('Products')).toBeVisible();
+});</code></pre>
+
+      <h2>TypeScript Interfaces Example</h2>
+      <pre><code class="language-typescript">interface LoginCredentials {
+  username: string;
+  password: string;
+}
+
+const validUser: LoginCredentials = {
+  username: 'standard_user',
+  password: 'secret_sauce',
+};</code></pre>
+
+      <nav class="prev-next">
+        <a href="sessions/session-00.html">&larr; Previous: Session 0</a>
+        <a href="sessions/session-01.html">Next: Session 1 &rarr;</a>
+      </nav>
+    </main>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/typescript.min.js"></script>
+  <script>hljs.highlightAll();</script>
+  <script src="js/nav.js" defer></script>
+  <script src="js/utils.js" defer></script>
+</body>
+</html>
