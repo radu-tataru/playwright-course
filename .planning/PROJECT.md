@@ -12,7 +12,8 @@ Engineers leave each session able to write and run real tests — not just read 
 
 ### Validated
 
-(None yet — ship to validate)
+- [x] Course website is a static HTML5/CSS3 site with no backend, deployable to GitHub Pages — *Validated in Phase 01: site-infrastructure*
+- [x] Course repo hosted on GitHub with GitHub Pages delivery — *Validated in Phase 01: site-infrastructure (deploy workflow created; end-to-end pending repo)*
 
 ### Active
 
