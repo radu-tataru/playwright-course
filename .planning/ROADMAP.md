@@ -83,7 +83,13 @@ Plans:
 2. Session 1 shows the compiled JavaScript output of a typed TypeScript file, and a reader can identify at the end of the session that TypeScript types do not exist at runtime
 3. Every session page in Sessions 0–1 opens with a "Why this matters" box that appears before any instructional content
 4. Each session page in Sessions 0–1 contains at least one explicit C#+Reqnroll → Playwright concept bridge callout (e.g., Reqnroll step definitions ≈ Playwright test functions)
-**Plans:** TBD
+**Plans:** 3 plans
+
+Plans:
+- [ ] 03-01-PLAN.md — Bridge callout CSS components (.bridge, .bridge-code) in components.css
+- [ ] 03-02-PLAN.md — Session 0: Environment Setup page (Codespace fork/open/verify walkthrough)
+- [ ] 03-03-PLAN.md — Session 1: TypeScript Primer page (types, interfaces, async/await, type erasure demo)
+
 **UI hint**: yes
 **Research flag**: standard
 **Can run parallel with:** none
@@ -129,6 +135,6 @@ Plans:
 |-------|----------------|--------|-----------|
 | 1. Site Infrastructure | 0/3 | Planning complete | — |
 | 2. Exercise Infrastructure | 0/2 | Planning complete | — |
-| 3. Foundation Content (Sessions 0–1) | 0/? | Not started | — |
+| 3. Foundation Content (Sessions 0–1) | 0/3 | Planning complete | — |
 | 4. Core Test Content (Sessions 2–4) | 0/? | Not started | — |
 | 5. Forms and POM Content (Sessions 5–6) | 0/? | Not started | — |
