@@ -20,7 +20,7 @@
 
 | # | Phase | Goal | Requirements | Success Criteria |
 |---|-------|------|--------------|-----------------|
-| 1 | Site Infrastructure | 1/3 | In Progress|  |
+| 1 | Site Infrastructure | 2/3 | In Progress|  |
 | 2 | Exercise Infrastructure | Codespaces-ready exercise repo that a learner can open and run Playwright from in under 5 minutes | EXER-01–04 | 3 criteria |
 | 3 | Foundation Content (Sessions 0–1) | Learners can set up their environment and understand TypeScript's mental model before writing any Playwright code | CONT-01, CONT-02, LEARN-01, LEARN-03 | 4 criteria |
 | 4 | Core Test Content (Sessions 2–4) | Learners can write, locate elements in, and assert on real Playwright tests — with quizzes and project assignments to verify understanding | CONT-03, CONT-04, CONT-05, QUIZ-01, QUIZ-02, QUIZ-03, QUIZ-04, QUIZ-05 | 5 criteria |
@@ -40,11 +40,11 @@
 3. The session sidebar shows all session entries and the current page is visually highlighted as active
 4. Prev/Next navigation links at the bottom of the template session page navigate to the correct adjacent pages
 5. Clicking the copy-to-clipboard button on a code block copies its content to the clipboard
-**Plans:** 1/3 plans executed
+**Plans:** 2/3 plans executed
 
 Plans:
 - [x] 01-01-PLAN.md — CSS layer stack (tokens, layout, components, syntax) + GitHub Actions deploy workflow
-- [ ] 01-02-PLAN.md — HTML pages (index + template session) + JS modules (nav + utils)
+- [x] 01-02-PLAN.md — HTML pages (index + template session) + JS modules (nav + utils)
 - [ ] 01-03-PLAN.md — Integration smoke tests + visual verification checkpoint
 
 **UI hint**: yes

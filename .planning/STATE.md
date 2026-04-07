@@ -3,12 +3,12 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: executing
-last_updated: "2026-04-07T18:06:13.184Z"
+last_updated: "2026-04-07T18:09:50.853Z"
 progress:
   total_phases: 5
   completed_phases: 0
   total_plans: 3
-  completed_plans: 1
+  completed_plans: 2
 ---
 
 # Project State
@@ -55,6 +55,7 @@ See: .planning/PROJECT.md (updated 2026-04-07)
 
 ---
 | Phase 01-site-infrastructure P01 | 2 | 2 tasks | 5 files |
+| Phase 01-site-infrastructure P02 | 2min | 2 tasks | 4 files |
 
 ## Accumulated Context
 
@@ -63,6 +64,8 @@ See: .planning/PROJECT.md (updated 2026-04-07)
 ()
 
 - [Phase 01-site-infrastructure]: Dark theme with navy/red accent colors for engineering-familiar aesthetic; CSS files linked separately (not @import) for independent caching; GitHub Pages Actions API v4/v5 over legacy gh-pages branch
+- [Phase 01-site-infrastructure]: Sidebar HTML duplicated across pages (not JS-injected) — static-site compatible, JS-free, readable source for students
+- [Phase 01-site-infrastructure]: base href=/Playwright-course/ placeholder with UPDATE comment — repo name unknown at authoring time, must change before deploy
 
 ### Key Constraints Carried Forward
 
@@ -85,6 +88,6 @@ See: .planning/PROJECT.md (updated 2026-04-07)
 
 ## Session Continuity
 
-**Last session:** 2026-04-07T18:06:13.181Z
+**Last session:** 2026-04-07T18:09:50.850Z
 **Next action:** Run `/gsd:plan-phase 1` to generate plans for Phase 1 (Site Infrastructure)
 **Parallel option:** Phase 2 (Exercise Infrastructure) can be planned and executed concurrently with Phase 1

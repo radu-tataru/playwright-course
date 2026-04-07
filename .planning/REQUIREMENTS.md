@@ -10,10 +10,10 @@
 - [x] **SITE-01**: Course site is a flat HTML5/CSS3 multi-page static site deployable to GitHub Pages with no build step
 - [x] **SITE-02**: GitHub Pages skeleton deployed with `<base>` tag fix before any content is authored (prevents base URL 404s)
 - [x] **SITE-03**: Pico CSS v2.1.1 (classless CDN) applied site-wide for consistent visual style with zero class markup
-- [ ] **SITE-04**: Highlight.js 11.11.1 (CDN) renders syntax-highlighted TypeScript/JavaScript on all code blocks
-- [ ] **SITE-05**: Session navigation sidebar shows all sessions with active-state highlighting current page
-- [ ] **SITE-06**: Prev/Next navigation links appear at bottom of each session page
-- [ ] **SITE-07**: Copy-to-clipboard button on all `<pre>` code blocks
+- [x] **SITE-04**: Highlight.js 11.11.1 (CDN) renders syntax-highlighted TypeScript/JavaScript on all code blocks
+- [x] **SITE-05**: Session navigation sidebar shows all sessions with active-state highlighting current page
+- [x] **SITE-06**: Prev/Next navigation links appear at bottom of each session page
+- [x] **SITE-07**: Copy-to-clipboard button on all `<pre>` code blocks
 
 ### Exercise Infrastructure
 
@@ -101,10 +101,10 @@
 | SITE-01 | Phase 1 | Complete |
 | SITE-02 | Phase 1 | Complete |
 | SITE-03 | Phase 1 | Complete |
-| SITE-04 | Phase 1 | Pending |
-| SITE-05 | Phase 1 | Pending |
-| SITE-06 | Phase 1 | Pending |
-| SITE-07 | Phase 1 | Pending |
+| SITE-04 | Phase 1 | Complete |
+| SITE-05 | Phase 1 | Complete |
+| SITE-06 | Phase 1 | Complete |
+| SITE-07 | Phase 1 | Complete |
 | EXER-01 | Phase 2 | Pending |
 | EXER-02 | Phase 2 | Pending |
 | EXER-03 | Phase 2 | Pending |
