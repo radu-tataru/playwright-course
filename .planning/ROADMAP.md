@@ -21,7 +21,7 @@
 | # | Phase | Goal | Requirements | Success Criteria |
 |---|-------|------|--------------|-----------------|
 | 1 | Site Infrastructure | 2/3 | In Progress|  |
-| 2 | Exercise Infrastructure | Codespaces-ready exercise repo that a learner can open and run Playwright from in under 5 minutes | EXER-01–04 | 3 criteria |
+| 2 | Exercise Infrastructure | 1/2 | In Progress|  |
 | 3 | Foundation Content (Sessions 0–1) | Learners can set up their environment and understand TypeScript's mental model before writing any Playwright code | CONT-01, CONT-02, LEARN-01, LEARN-03 | 4 criteria |
 | 4 | Core Test Content (Sessions 2–4) | Learners can write, locate elements in, and assert on real Playwright tests — with quizzes and project assignments to verify understanding | CONT-03, CONT-04, CONT-05, QUIZ-01, QUIZ-02, QUIZ-03, QUIZ-04, QUIZ-05 | 5 criteria |
 | 5 | Forms and POM Content (Sessions 5–6) | Learners can automate a complete form flow and refactor flat tests into a Page Object Model | CONT-06, CONT-07, LEARN-02, QUIZ-06 | 4 criteria |
@@ -62,10 +62,10 @@ Plans:
 2. Running `npx playwright test` in the Session 0 starter branch executes without error (even with zero test files — Playwright exits cleanly)
 3. Writing a Playwright call without `await` produces an ESLint error in the editor immediately, before any test is run
 4. All `session-NN-starter` and `session-NN-complete` branches (Sessions 0–6) exist and each starter branch contains the pre-wired `package.json`, `playwright.config.ts`, and `/tests`, `/pages`, `/data` folder structure
-**Plans:** 2 plans
+**Plans:** 1/2 plans executed
 
 Plans:
-- [ ] 02-01-PLAN.md — Core scaffold: package.json, playwright.config.ts, tsconfig.json, eslint.config.mjs, devcontainer.json, directory structure
+- [x] 02-01-PLAN.md — Core scaffold: package.json, playwright.config.ts, tsconfig.json, eslint.config.mjs, devcontainer.json, directory structure
 - [ ] 02-02-PLAN.md — Branch setup script (14 branches) + session-00-complete login test + human verification
 
 **UI hint**: no

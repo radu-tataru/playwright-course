@@ -2,20 +2,20 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: planning
-last_updated: "2026-04-07T18:27:15.971Z"
+status: executing
+last_updated: "2026-04-07T18:47:37.997Z"
 progress:
   total_phases: 5
   completed_phases: 1
-  total_plans: 3
-  completed_plans: 3
+  total_plans: 5
+  completed_plans: 4
 ---
 
 # Project State
 
 **Project:** Playwright Course for QA Engineers
 **Milestone:** v1.0
-**Status:** Ready to plan
+**Status:** Executing Phase 02
 
 ---
 
@@ -28,7 +28,7 @@ None — not started
 See: .planning/PROJECT.md (updated 2026-04-07)
 
 **Core value:** Engineers leave each session able to write and run real tests
-**Current focus:** Phase 01 — site-infrastructure
+**Current focus:** Phase 02 — exercise-infrastructure
 
 ---
 
@@ -57,6 +57,7 @@ See: .planning/PROJECT.md (updated 2026-04-07)
 | Phase 01-site-infrastructure P01 | 2 | 2 tasks | 5 files |
 | Phase 01-site-infrastructure P02 | 2min | 2 tasks | 4 files |
 | Phase 01-site-infrastructure P03 | 15min | 2 tasks | 2 files |
+| Phase 02-exercise-infrastructure P01 | 8min | 2 tasks | 9 files |
 
 ## Accumulated Context
 
@@ -68,6 +69,7 @@ See: .planning/PROJECT.md (updated 2026-04-07)
 - [Phase 01-site-infrastructure]: Sidebar HTML duplicated across pages (not JS-injected) — static-site compatible, JS-free, readable source for students
 - [Phase 01-site-infrastructure]: base href=/Playwright-course/ placeholder with UPDATE comment — repo name unknown at authoring time, must change before deploy
 - [Phase 01-site-infrastructure]: base href set to '/' for local dev — must update to /repo-name/ before GitHub Pages deploy; marked with HTML comment in both HTML files
+- [Phase 02-exercise-infrastructure]: Chromium only with workers=1 for predictable beginner output; ESLint flat config (eslint.config.mjs) with no-floating-promises active from Session 0
 
 ### Key Constraints Carried Forward
 
@@ -90,6 +92,6 @@ See: .planning/PROJECT.md (updated 2026-04-07)
 
 ## Session Continuity
 
-**Last session:** 2026-04-07T18:23:18.436Z
+**Last session:** 2026-04-07T18:47:37.994Z
 **Next action:** Run `/gsd:plan-phase 1` to generate plans for Phase 1 (Site Infrastructure)
 **Parallel option:** Phase 2 (Exercise Infrastructure) can be planned and executed concurrently with Phase 1
