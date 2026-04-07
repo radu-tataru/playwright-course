@@ -62,7 +62,12 @@ Plans:
 2. Running `npx playwright test` in the Session 0 starter branch executes without error (even with zero test files — Playwright exits cleanly)
 3. Writing a Playwright call without `await` produces an ESLint error in the editor immediately, before any test is run
 4. All `session-NN-starter` and `session-NN-complete` branches (Sessions 0–6) exist and each starter branch contains the pre-wired `package.json`, `playwright.config.ts`, and `/tests`, `/pages`, `/data` folder structure
-**Plans:** TBD
+**Plans:** 2 plans
+
+Plans:
+- [ ] 02-01-PLAN.md — Core scaffold: package.json, playwright.config.ts, tsconfig.json, eslint.config.mjs, devcontainer.json, directory structure
+- [ ] 02-02-PLAN.md — Branch setup script (14 branches) + session-00-complete login test + human verification
+
 **UI hint**: no
 **Research flag**: standard
 **Can run parallel with:** Phase 1
@@ -123,7 +128,7 @@ Plans:
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Site Infrastructure | 0/3 | Planning complete | — |
-| 2. Exercise Infrastructure | 0/? | Not started | — |
+| 2. Exercise Infrastructure | 0/2 | Planning complete | — |
 | 3. Foundation Content (Sessions 0–1) | 0/? | Not started | — |
 | 4. Core Test Content (Sessions 2–4) | 0/? | Not started | — |
 | 5. Forms and POM Content (Sessions 5–6) | 0/? | Not started | — |
