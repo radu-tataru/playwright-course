@@ -40,7 +40,13 @@
 3. The session sidebar shows all session entries and the current page is visually highlighted as active
 4. Prev/Next navigation links at the bottom of the template session page navigate to the correct adjacent pages
 5. Clicking the copy-to-clipboard button on a code block copies its content to the clipboard
-**Plans:** TBD
+**Plans:** 3 plans
+
+Plans:
+- [ ] 01-01-PLAN.md — CSS layer stack (tokens, layout, components, syntax) + GitHub Actions deploy workflow
+- [ ] 01-02-PLAN.md — HTML pages (index + template session) + JS modules (nav + utils)
+- [ ] 01-03-PLAN.md — Integration smoke tests + visual verification checkpoint
+
 **UI hint**: yes
 **Research flag**: standard
 **Can run parallel with:** Phase 2
@@ -116,7 +122,7 @@
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Site Infrastructure | 0/? | Not started | — |
+| 1. Site Infrastructure | 0/3 | Planning complete | — |
 | 2. Exercise Infrastructure | 0/? | Not started | — |
 | 3. Foundation Content (Sessions 0–1) | 0/? | Not started | — |
 | 4. Core Test Content (Sessions 2–4) | 0/? | Not started | — |
