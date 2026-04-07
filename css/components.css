@@ -1,0 +1,289 @@
+/* components.css — UI component styles */
+/* Sidebar nav, code blocks, copy button, prev/next navigation.
+   Depends on tokens.css for custom property values. */
+
+/* ─── Sidebar ─────────────────────────────────────────────────── */
+
+.sidebar-logo {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  text-decoration: none;
+  margin-bottom: var(--spacing-lg);
+  padding-bottom: var(--spacing-md);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.sidebar-logo:hover {
+  color: var(--color-accent-hover);
+}
+
+.sidebar-section-label {
+  font-size: var(--font-size-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-text-muted);
+  margin: var(--spacing-lg) 0 var(--spacing-xs) 0;
+  padding: 0 var(--spacing-md);
+}
+
+/* Sidebar navigation links */
+.sidebar nav a {
+  display: block;
+  padding: var(--spacing-sm) var(--spacing-md);
+  color: var(--color-text-muted);
+  text-decoration: none;
+  border-radius: var(--border-radius-sm);
+  font-size: var(--font-size-sm);
+  transition: color var(--transition-fast), background var(--transition-fast);
+}
+
+/* Active page link */
+.sidebar nav a[aria-current="page"] {
+  background: var(--color-accent);
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Hover state (skip when already active) */
+.sidebar nav a:hover:not([aria-current="page"]) {
+  color: var(--color-accent-hover);
+  background: rgba(233, 69, 96, 0.1);
+}
+
+/* ─── Code Blocks ─────────────────────────────────────────────── */
+
+/* Code block container */
+pre {
+  position: relative;
+  background: var(--color-bg-code);
+  padding: var(--spacing-md);
+  border-radius: var(--border-radius-md);
+  overflow-x: auto;
+  margin: var(--spacing-md) 0;
+  border: 1px solid var(--color-border);
+}
+
+/* Optional filename label above the code block */
+pre[data-filename]::before {
+  content: attr(data-filename);
+  display: block;
+  font-family: var(--font-mono);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  margin-bottom: var(--spacing-sm);
+  padding-bottom: var(--spacing-sm);
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* Copy-to-clipboard button */
+.copy-btn {
+  position: absolute;
+  top: var(--spacing-sm);
+  right: var(--spacing-sm);
+  background: var(--color-bg-surface);
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-sm);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-family: var(--font-system);
+  transition: color var(--transition-fast), background var(--transition-fast);
+  line-height: 1.4;
+}
+
+.copy-btn:hover {
+  color: var(--color-accent);
+  background: var(--color-bg);
+  border-color: var(--color-accent);
+}
+
+.copy-btn.copied {
+  color: var(--color-success);
+  border-color: var(--color-success);
+}
+
+/* ─── Previous / Next session links ──────────────────────────── */
+
+.prev-next {
+  display: flex;
+  justify-content: space-between;
+  margin-top: var(--spacing-xl);
+  padding-top: var(--spacing-lg);
+  border-top: 1px solid var(--color-border);
+}
+
+.prev-next a {
+  color: var(--color-accent);
+  text-decoration: none;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 1px solid var(--color-accent);
+  border-radius: var(--border-radius-sm);
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.prev-next a:hover {
+  color: var(--color-accent-hover);
+  background: rgba(233, 69, 96, 0.1);
+  border-color: var(--color-accent-hover);
+}
+
+.prev-next .prev::before {
+  content: '\2190 ';
+}
+
+.prev-next .next::after {
+  content: ' \2192';
+}
+
+/* ─── Quiz Components ─────────────────────────────────────────── */
+
+.quiz-container {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-md);
+  padding: var(--spacing-lg);
+  margin: var(--spacing-xl) 0;
+}
+
+.quiz-question {
+  margin-bottom: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.quiz-question:last-of-type {
+  border-bottom: none;
+}
+
+.quiz-question p {
+  font-weight: 600;
+  margin-bottom: var(--spacing-sm);
+}
+
+.quiz-options {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.quiz-options li {
+  margin-bottom: var(--spacing-xs);
+}
+
+.quiz-options button {
+  width: 100%;
+  text-align: left;
+  background: var(--color-bg);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-sm);
+  padding: var(--spacing-sm) var(--spacing-md);
+  cursor: pointer;
+  font-size: var(--font-size-base);
+  font-family: var(--font-system);
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+
+.quiz-options button:hover:not(:disabled) {
+  border-color: var(--color-accent);
+  background: rgba(233, 69, 96, 0.07);
+}
+
+.quiz-options button.correct {
+  border-color: var(--color-success);
+  background: rgba(76, 175, 80, 0.15);
+  color: var(--color-success);
+}
+
+.quiz-options button.incorrect {
+  border-color: var(--color-error);
+  background: rgba(244, 67, 54, 0.15);
+  color: var(--color-error);
+}
+
+.quiz-explanation {
+  margin-top: var(--spacing-sm);
+  padding: var(--spacing-sm) var(--spacing-md);
+  background: var(--color-bg);
+  border-radius: var(--border-radius-sm);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  display: none;
+}
+
+.quiz-explanation.visible {
+  display: block;
+}
+
+.quiz-score {
+  text-align: center;
+  padding: var(--spacing-lg);
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+/* ─── Exercise block ──────────────────────────────────────────── */
+
+.exercise-block {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-accent);
+  border-radius: var(--border-radius-md);
+  padding: var(--spacing-lg);
+  margin: var(--spacing-xl) 0;
+}
+
+.exercise-block h2,
+.exercise-block h3 {
+  color: var(--color-accent);
+  margin-top: 0;
+  border: none;
+}
+
+.btn-exercise {
+  display: inline-block;
+  background: var(--color-accent);
+  color: #fff;
+  font-weight: 600;
+  padding: var(--spacing-sm) var(--spacing-lg);
+  border-radius: var(--border-radius-sm);
+  text-decoration: none;
+  transition: background var(--transition-fast);
+}
+
+.btn-exercise:hover {
+  background: var(--color-accent-hover);
+  color: #fff;
+}
+
+/* ─── Callout / Note boxes ────────────────────────────────────── */
+
+.callout {
+  padding: var(--spacing-md) var(--spacing-lg);
+  border-radius: var(--border-radius-md);
+  margin: var(--spacing-lg) 0;
+  border-left: 4px solid;
+}
+
+.callout-note {
+  background: rgba(97, 175, 239, 0.1);
+  border-color: #61afef;
+  color: var(--color-text);
+}
+
+.callout-warning {
+  background: rgba(229, 192, 123, 0.1);
+  border-color: #e5c07b;
+  color: var(--color-text);
+}
+
+.callout-tip {
+  background: rgba(76, 175, 80, 0.1);
+  border-color: var(--color-success);
+  color: var(--color-text);
+}

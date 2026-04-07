@@ -1,0 +1,41 @@
+/* tokens.css — CSS custom properties (design tokens) */
+/* All colors, spacing, and typographic values defined here.
+   Import or link this file before any other CSS. */
+
+:root {
+  /* Colors */
+  --color-bg: #1a1a2e;
+  --color-bg-surface: #16213e;
+  --color-bg-code: #0f3460;
+  --color-text: #e0e0e0;
+  --color-text-muted: #a0a0a0;
+  --color-accent: #e94560;
+  --color-accent-hover: #ff6b81;
+  --color-border: #2a2a4a;
+  --color-success: #4caf50;
+  --color-error: #f44336;
+
+  /* Spacing */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+
+  /* Typography */
+  --font-mono: 'Cascadia Code', 'Fira Code', 'Consolas', monospace;
+  --font-system: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;
+  --font-size-base: 1rem;
+  --font-size-sm: 0.875rem;
+  --font-size-lg: 1.125rem;
+  --line-height-base: 1.6;
+  --line-height-heading: 1.3;
+
+  /* Layout */
+  --sidebar-width: 240px;
+  --content-max-width: 750px;
+  --border-radius-sm: 4px;
+  --border-radius-md: 6px;
+  --transition-fast: 150ms ease;
+}
