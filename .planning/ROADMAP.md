@@ -66,7 +66,7 @@ Plans:
 
 Plans:
 - [x] 02-01-PLAN.md — Core scaffold: package.json, playwright.config.ts, tsconfig.json, eslint.config.mjs, devcontainer.json, directory structure
-- [ ] 02-02-PLAN.md — Branch setup script (14 branches) + session-00-complete login test + human verification
+- [x] 02-02-PLAN.md — Branch setup script (14 branches) + session-00-complete login test + human verification
 
 **UI hint**: no
 **Research flag**: standard

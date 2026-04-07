@@ -3,12 +3,12 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: executing
-last_updated: "2026-04-07T18:47:37.997Z"
+last_updated: "2026-04-07T19:00:16.575Z"
 progress:
   total_phases: 5
-  completed_phases: 1
+  completed_phases: 2
   total_plans: 5
-  completed_plans: 4
+  completed_plans: 5
 ---
 
 # Project State
@@ -58,6 +58,7 @@ See: .planning/PROJECT.md (updated 2026-04-07)
 | Phase 01-site-infrastructure P02 | 2min | 2 tasks | 4 files |
 | Phase 01-site-infrastructure P03 | 15min | 2 tasks | 2 files |
 | Phase 02-exercise-infrastructure P01 | 8min | 2 tasks | 9 files |
+| Phase 02-exercise-infrastructure P02-02 | 20min | 2 tasks | 2 files |
 
 ## Accumulated Context
 
@@ -70,6 +71,7 @@ See: .planning/PROJECT.md (updated 2026-04-07)
 - [Phase 01-site-infrastructure]: base href=/Playwright-course/ placeholder with UPDATE comment — repo name unknown at authoring time, must change before deploy
 - [Phase 01-site-infrastructure]: base href set to '/' for local dev — must update to /repo-name/ before GitHub Pages deploy; marked with HTML comment in both HTML files
 - [Phase 02-exercise-infrastructure]: Chromium only with workers=1 for predictable beginner output; ESLint flat config (eslint.config.mjs) with no-floating-promises active from Session 0
+- [Phase 02-exercise-infrastructure]: branch-setup.sh excludes login.spec.ts from main/session-00-starter; git branch -m main normalizes branch name; session complete branches are empty stubs for Phase 3/4/5
 
 ### Key Constraints Carried Forward
 
@@ -92,6 +94,6 @@ See: .planning/PROJECT.md (updated 2026-04-07)
 
 ## Session Continuity
 
-**Last session:** 2026-04-07T18:47:37.994Z
+**Last session:** 2026-04-07T19:00:16.573Z
 **Next action:** Run `/gsd:plan-phase 1` to generate plans for Phase 1 (Site Infrastructure)
 **Parallel option:** Phase 2 (Exercise Infrastructure) can be planned and executed concurrently with Phase 1

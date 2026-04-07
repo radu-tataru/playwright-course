@@ -19,7 +19,7 @@
 
 - [x] **EXER-01**: Exercise repo includes `devcontainer.json` pointing to `mcr.microsoft.com/playwright:latest` with VS Code Playwright extension and ESLint pre-configured
 - [x] **EXER-02**: `@typescript-eslint/no-floating-promises` ESLint rule is active in the starter repo from Session 0
-- [ ] **EXER-03**: Per-session `session-NN-starter` and `session-NN-complete` branches exist for Sessions 0–6
+- [x] **EXER-03**: Per-session `session-NN-starter` and `session-NN-complete` branches exist for Sessions 0–6
 - [x] **EXER-04**: `package.json`, `playwright.config.ts`, and base folder structure (`/tests`, `/pages`, `/data`) are pre-wired in the starter
 
 ### Course Content — Sessions 0–6
@@ -107,7 +107,7 @@
 | SITE-07 | Phase 1 | Complete |
 | EXER-01 | Phase 2 | Complete |
 | EXER-02 | Phase 2 | Complete |
-| EXER-03 | Phase 2 | Pending |
+| EXER-03 | Phase 2 | Complete |
 | EXER-04 | Phase 2 | Complete |
 | CONT-01 | Phase 3 | Pending |
 | CONT-02 | Phase 3 | Pending |
