@@ -21,7 +21,7 @@ Requirements in scope: EXER-01, EXER-02, EXER-03, EXER-04
 
 ### Branch Strategy
 - **D-02: Progressive starter branches** — Each `session-NN-starter` branch inherits the previous session's completed work. For example, `session-02-starter` contains the finished tests from Session 1 as its baseline. Learners only add new code for the current session.
-  - *Rationale: mirrors how a real project evolves; learners always have working code to build on.*
+  - *Explicitly chosen over isolated (each starter clean) and hybrid (starter = scaffold + relevant prior code). Rationale: mirrors how a real project evolves; learners always have working code to build on.*
 - **D-03: Branch naming** — `session-NN-starter` and `session-NN-complete` for sessions 00–06 (14 branches total, plus `main`).
 
 ### Session 0 Starter Content
