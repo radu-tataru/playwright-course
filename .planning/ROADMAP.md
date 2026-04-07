@@ -45,7 +45,7 @@
 Plans:
 - [x] 01-01-PLAN.md — CSS layer stack (tokens, layout, components, syntax) + GitHub Actions deploy workflow
 - [x] 01-02-PLAN.md — HTML pages (index + template session) + JS modules (nav + utils)
-- [ ] 01-03-PLAN.md — Integration smoke tests + visual verification checkpoint
+- [x] 01-03-PLAN.md — Integration smoke tests + visual verification checkpoint
 
 **UI hint**: yes
 **Research flag**: standard
